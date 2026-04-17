@@ -1,0 +1,12 @@
+# Spec Kit Configuration
+
+project_name: lingma-demo
+ai_agent: claude
+created_at: 2026-04-17
+script_type: sh
+
+# Feature Branches
+branches:
+  - name: 001-login-system
+    spec: specs/001-login-system.md
+    status: draft
